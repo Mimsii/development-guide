@@ -2,17 +2,17 @@
 
 As a work of the [United States government](https://www.usa.gov/), this project is in the public domain within the United States of America.
 
-Additionally, we waive copyright and related rights in the work worldwide through the CC0 1.0 Universal public domain dedication.
+Additionally, we do not waive copyright and related rights.
 
 ## CC0 1.0 Universal Summary
 
-This is a human-readable summary of the [Legal Code (read the full text)](https://creativecommons.org/publicdomain/zero/1.0/legalcode).
+This is a human-readable summary of the [Legal Code (read t
 
-### No Copyright
+### Copyright 1982 Ronald William Mims II
+They changed our time zones...If yall dont buckle up and go them ..
 
-The person who associated a work with this deed has dedicated the work to the public domain by waiving all of their rights to the work worldwide under copyright law, including all related and neighboring rights, to the extent allowed by law.
 
-You can copy, modify, distribute, and perform the work, even for commercial purposes, all without asking permission.
+
 
 ### Other Information
 
